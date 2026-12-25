@@ -1,0 +1,187 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "step": "Landing page renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing has no horizontal overflow (1440px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing “Try demo” button found",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Demo account opens dashboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard log-workout button clicked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard shows workout as completed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard quick-log a remaining meal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Ask page Telugu language button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Telugu question gets a Telugu answer",
+      "ok": true,
+      "detail": "్ ఉంది. ప్రతి ప్లేట్‌లో ఒక ప్రోటీన్ వంతు ఉంచడం సులభమైన నియమం.  01:28 pm · తెలుగు · Demo coach వినిపించండి ప్రోటీన్ కోసం ఏం తినాలి? ఈరోజు వర్కవుట్ ఏమిటి? అలవాట్లను ఎలా కొనసాగించాలి?"
+    },
+    {
+      "step": "Ask page switches back to English",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Workout planner renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Workout regenerate modal opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Home option selected in regenerate modal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Generate new plan clicked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Regenerated plan switches to home",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Nutrition planner renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Food estimator tab opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Estimator adds Paneer bhurji to plate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Plate shows estimated protein",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Habit tracker renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Add-habit modal opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Custom habit added",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Progress analytics renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Refresh recommendations clicked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Recovery coach renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Save recovery check-in clicked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Recovery check-in saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Profile page renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Registration creates a new account and opens onboarding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Onboarding “Generate my plan” clicked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "New user lands on a personalised dashboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing has no horizontal overflow (390px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Mobile demo button works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard has no horizontal overflow (390px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Ask page has no horizontal overflow (390px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Nutrition page has no horizontal overflow (390px)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-25T13:29:25.260Z"
+}

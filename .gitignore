@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output (a prebuilt dist is intentionally included in the Day 1 delivery zip)
+# frontend/dist/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Python artifacts (not part of Day 1)
+__pycache__/
+*.pyc
+.venv/
